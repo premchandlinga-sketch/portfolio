@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linga Premchand – AI/ML Engineer</title>
+<meta name="description" content="Portfolio of Linga Premchand, AI/ML engineer building RAG, agentic AI and LLM workflow applications.">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f2f5f4; --card:#ffffff; --ink:#14262b; --muted:#4f6468; --line:#cfdcda;
+  --accent:#1f6f6b; --accent-ink:#ffffff; --signal:#c2410c; --chip:#e1ece9;
+  --serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1a1d; --card:#142428; --ink:#e3efed; --muted:#9bb3b0; --line:#27403f;
+    --accent:#5fd0c5; --accent-ink:#0e1a1d; --signal:#fb923c; --chip:#1b3236;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1a1d; --card:#142428; --ink:#e3efed; --muted:#9bb3b0; --line:#27403f;
+  --accent:#5fd0c5; --accent-ink:#0e1a1d; --signal:#fb923c; --chip:#1b3236;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+nav b{font-family:var(--serif);font-size:1.1rem;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-size:.92rem;padding:2px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--accent)}
+nav button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:3px 10px;cursor:pointer;font:inherit;font-size:.85rem}
+section{padding:54px 0 6px}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0}
+h2{font-size:1.9rem;margin-bottom:22px}
+h3{font-size:1.25rem}
+p{margin:0 0 12px}
+.hero{max-width:720px;padding:56px 0 20px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:8px}
+.role{font-size:1.15rem;color:var(--accent);font-weight:600;margin-bottom:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-block;padding:9px 18px;border-radius:6px;border:1.5px solid var(--accent);text-decoration:none;font-weight:600;font-size:.95rem}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.alt{color:var(--accent)}
+.btn:hover{filter:brightness(1.1)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
+.stack li{background:var(--chip);border-radius:5px;padding:2px 9px;font-size:.8rem;font-family:var(--mono)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.chips li{background:var(--chip);border:1px solid var(--line);border-radius:6px;padding:3px 11px;font-size:.9rem}
+.skills dt{font-weight:700;margin:16px 0 6px;font-family:var(--serif)}
+.skills dd{margin:0}
+/* project timeline */
+.projects{border-left:2px solid var(--line);margin-left:6px;padding-left:26px}
+.proj{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;margin-bottom:26px}
+.proj::before{content:"";position:absolute;left:-36px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.proj.featured{border-color:var(--accent)}
+.proj header{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+.proj ul,.proj ol{margin:6px 0 12px;padding-left:20px}
+.proj li{margin-bottom:4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}
+.cols h4{margin:12px 0 2px;font-family:var(--serif);font-size:1.02rem}
+.tag{font-size:.82rem;color:var(--signal);font-weight:600}
+details{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.muted{color:var(--muted)}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+footer{margin-top:60px;border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){.cols{grid-template-columns:1fr}.projects{padding-left:18px}.proj::before{left:-28px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <b>Linga Premchand</b>
+  <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  <button id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+</div></nav>
+
+<main class="wrap">
+<div class="hero">
+  <div>
+    <h1>Linga Premchand</h1>
+    <div class="role">AI/ML Engineer in Hyderabad</div>
+    <p>I build AI applications that retrieve, reason and act: RAG chatbots, multi-agent content workflows and LLM-driven automations, shipped with Django, FastAPI and React.</p>
+    <div class="btns">
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn alt" href="mailto:premchandlinga@gmail.com">Email me</a>
+      <a class="btn alt" href="https://github.com/premchandlinga-sketch">GitHub</a>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I’m an AI/ML engineer with strong foundations in machine learning, deep learning, Generative AI and Agentic AI. I design end-to-end workflows, from preprocessing, training and evaluation to deployment and LLM-powered systems, and I build them as production-ready applications with Django, FastAPI, RAG pipelines, vector databases and scalable architectures.</p>
+  <p>Right now I’m an Agentic AI intern at Pranathi Software Solutions, building retrieval-augmented applications that reason over enterprise documents.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd><ul class="chips"><li>Python</li><li>SQL</li></ul></dd>
+    <dt>AI and agents</dt><dd><ul class="chips"><li>LangChain</li><li>LangGraph</li><li>RAG</li><li>Generative AI</li><li>Agentic AI</li><li>n8n automation</li><li>ChromaDB</li><li>Groq</li></ul></dd>
+    <dt>Machine learning</dt><dd><ul class="chips"><li>Scikit-learn</li><li>Supervised learning</li><li>Unsupervised learning</li><li>Random Forest</li><li>SVM</li><li>Decision Tree</li><li>XGBoost</li></ul></dd>
+    <dt>Deep learning</dt><dd><ul class="chips"><li>ANN</li><li>CNN</li><li>RNN</li><li>LSTM</li><li>GRU</li><li>Transformers</li><li>Attention mechanisms</li><li>TensorFlow</li></ul></dd>
+    <dt>Data analysis</dt><dd><ul class="chips"><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li><li>Data preprocessing</li><li>Feature scaling</li></ul></dd>
+    <dt>Backend, frontend and tools</dt><dd><ul class="chips"><li>FastAPI</li><li>Django</li><li>REST APIs</li><li>React</li><li>Redis</li><li>Celery</li><li>Docker</li></ul></dd>
+  </dl>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <article class="proj featured">
+      <header><h3>AI Customer Support Assistant</h3><a href="https://github.com/premchandlinga-sketch/Ai_customer_support">View on GitHub</a></header>
+      <p>A chat assistant built with n8n, Django REST Framework, React and a Groq LLM. It understands customer requests, answers company questions, collects ticket details and automates the follow-up: ticket creation, email, Telegram alerts and Google Sheets updates. Built for the AI Automation Internship assignment, “Option 1: AI Customer Support Assistant”.</p>
+      <div class="cols">
+        <div>
+          <h4>Intent classification</h4>
+          <p>The assistant routes each conversation by intent: greeting, company information or support ticket creation.</p>
+          <h4>Company information</h4>
+          <p>Answers questions about the company, warranty, services and policies.</p>
+          <h4>Support ticket assistant</h4>
+          <p>Asks follow-up questions to collect the order ID and issue description, then creates the ticket.</p>
+          <h4>Conversation memory</h4>
+          <p>Redis memory through n8n lets the assistant remember earlier messages in a chat.</p>
+        </div>
+        <div>
+          <h4>What happens after a ticket is requested</h4>
+          <ol>
+            <li>Django forwards the message to n8n.</li>
+            <li>The intent agent picks the route.</li>
+            <li>The support assistant collects the order ID and issue.</li>
+            <li>The customer is verified.</li>
+            <li>The ticket is created and saved in Google Sheets.</li>
+            <li>Telegram alerts the support team.</li>
+            <li>Gmail sends the customer a confirmation.</li>
+          </ol>
+        </div>
+      </div>
+      <ul class="stack"><li>Groq Llama 3.3 70B Versatile</li><li>n8n</li><li>Django REST</li><li>React</li><li>Vite</li><li>TypeScript</li><li>Tailwind CSS</li><li>Axios</li><li>Redis</li><li>SQLite</li><li>Google Sheets</li><li>Gmail</li><li>Telegram</li><li>Webhooks</li></ul>
+      <details>
+        <summary>Setup and future improvements</summary>
+        <p>Run the Django backend (virtual environment, <code>pip install -r requirements.txt</code>, copy <code>.env.example</code> to <code>.env</code>, <code>migrate</code>, <code>runserver</code>) and the React frontend (<code>npm install</code>, <code>npm run dev</code>). In n8n, import <code>workflow/customer_support_workflow.json</code>, add the Groq, Gmail, Telegram and Google Sheets credentials, and activate the workflow.</p>
+        <p class="muted">Next: product and issue validation before ticket creation, voice support, WhatsApp, human-agent handoff, customer authentication, AWS deployment and an analytics dashboard.</p>
+      </details>
+    </article>
+
+    <article class="proj">
+      <header><h3>Multi-Agent Social Media Content Generation System</h3></header>
+      <p>A five-node LangGraph workflow on Groq Llama (strategy, hashtags, platform copywriter and critic) writes platform-specific posts.</p>
+      <ul>
+        <li>A rule-based critic checks platform limits, such as Twitter’s 280 characters, and triggers up to three revisions.</li>
+        <li>React 19 and Django REST front end with SimpleJWT authentication, OAuth 2.0 account linking (Factory/Provider pattern) and Celery/Redis scheduled publishing.</li>
+        <li>A multi-stage Docker build serves the React app and Django API from one container, with Docker Compose running the web service, Celery worker and Redis locally.</li>
+      </ul>
+      <ul class="stack"><li>LangGraph</li><li>Groq Llama</li><li>React 19</li><li>Django REST</li><li>SimpleJWT</li><li>OAuth 2.0</li><li>Celery</li><li>Redis</li><li>Docker</li></ul>
+    </article>
+
+    <article class="proj">
+      <header><h3>Session-Based RAG Chatbot</h3><a href="https://github.com/premchandlinga-sketch/django-react-rag-chatbot">View on GitHub</a></header>
+      <p>A full-stack chatbot for asking questions about uploaded PDFs. Each chat session keeps its own documents, history and vector store.</p>
+      <ul>
+        <li>PDFs are split into overlapping chunks (about 800 characters with 150 of overlap) and embedded with <code>all-MiniLM-L6-v2</code>.</li>
+        <li>Chunks are stored in a persistent, per-session ChromaDB collection and retrieved by similarity search. Summary questions retrieve more chunks than factual ones.</li>
+        <li>A Groq-hosted Llama model answers from the retrieved context and chat history, returning file-name and page citations, and declines to invent answers that aren’t in the documents.</li>
+        <li>Django REST API for sessions, uploads, messages and document deletion, with automatic session titles and a React/Vite interface. Retrieval experiments are recorded in notebooks with MLflow.</li>
+      </ul>
+      <ul class="stack"><li>Django 5</li><li>DRF</li><li>React 19</li><li>Vite</li><li>LangChain</li><li>ChromaDB</li><li>Sentence Transformers</li><li>Groq</li><li>SQLite</li></ul>
+    </article>
+
+    <article class="proj">
+      <header><h3>Meeting Assistant AI</h3><a href="https://github.com/premchandlinga-sketch/Meetingassistantai">View on GitHub</a></header>
+      <p>A FastAPI backend that turns meeting audio and calendar details into structured meeting intelligence.</p>
+      <ul>
+        <li>Creates meetings with linked Google Calendar events, then transcribes uploaded audio with Whisper large-v3-turbo on Groq.</li>
+        <li>An LLM produces a summary plus action items, decisions, unresolved questions and topics, validated with Pydantic and stored with SQLAlchemy.</li>
+        <li>Pushes action items to Trello as cards, writes summaries into calendar event descriptions, and streams live PCM audio transcription over a WebSocket.</li>
+      </ul>
+      <ul class="stack"><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>Pydantic</li><li>Groq Whisper</li><li>Google Calendar API</li><li>Trello API</li><li>WebSocket</li></ul>
+    </article>
+
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience and training</h2>
+  <div class="row"><div><b>Agentic AI Intern</b>, Pranathi Software Solutions
+    <p class="muted">Building Agentic AI applications with LLMs, RAG, Django and vector databases. Built workflows that reason, retrieve information and respond in context, with document processing, embeddings and conversational memory for enterprise use.</p></div></div>
+  <div class="row"><div><b>Data Science and Artificial Intelligence</b>, 360DigiTMG
+    <p class="muted">Industry-oriented training in Python, SQL, machine learning, data analysis and deep learning, applied to real-world datasets: preprocessing, feature engineering, predictive modelling and evaluation.</p></div></div>
+</section>
+
+<section id="education">
+  <h2>Education and certifications</h2>
+  <div class="row"><span><b>B.Tech, Computer Science (Data Science)</b>, CMR Institute of Technology</span><span class="muted">CGPA 6.54/10</span></div>
+  <div class="row"><span><b>Intermediate (MPC)</b>, Sri Chaitanya Junior College</span><span class="muted">97.2%</span></div>
+  <div class="row"><span><b>SSC</b>, Vikas Grammar High School</span><span class="muted">CGPA 9.7/10</span></div>
+  <p style="margin-top:16px">Certifications in Python, SQL and Power BI. <a href="https://drive.google.com/drive/folders/1di4O6758SxbDdb24KJsp3JGux3CPv-mv">View certificates</a></p>
+</section>
+
+<section id="contact">
+  <h2>Get in touch</h2>
+  <p>I’m open to AI/ML and agentic AI roles. The quickest way to reach me is by email.</p>
+  <div class="contact">
+    <a class="btn main" href="mailto:premchandlinga@gmail.com">premchandlinga@gmail.com</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/premchandlinga">LinkedIn</a>
+    <a class="btn alt" href="https://github.com/premchandlinga-sketch">GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Linga Premchand · Hyderabad, Telangana</div></footer>
+
+<script>
+(function(){
+  var b=document.getElementById('theme'),r=document.documentElement;
+  b.addEventListener('click',function(){
+    var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+    r.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
